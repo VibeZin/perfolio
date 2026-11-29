@@ -9,13 +9,9 @@ export default function About() {
     'Semiconductors',
     'Finance',
     'Stock Markets',
-    'Chess',
     'Business Strategy',
     'Nano Tech',
     'CPU & GPU',
-    'Software Craftsmanship',
-    'Management',
-    'Geopolitics',
   ];
 
   const containerVariants = {
